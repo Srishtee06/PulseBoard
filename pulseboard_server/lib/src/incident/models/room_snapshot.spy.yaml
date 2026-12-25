@@ -1,0 +1,13 @@
+### Initial full state snapshot returned when creating or joining a room.
+class: RoomSnapshot
+fields:
+  ### The incident room metadata.
+  room: IncidentRoom
+  ### The responder record for the caller.
+  currentResponder: Responder
+  ### All responders currently in the room.
+  responders: List<Responder>
+  ### Ordered list of action tasks in the room.
+  tasks: List<ActionTask>
+  ### Immutable audit timeline entries (newest first).
+  timeline: List<TimelineEvent>

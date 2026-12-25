@@ -1,0 +1,21 @@
+### Immutable append-only audit log entry for an incident room.
+class: TimelineEvent
+table: timeline_event
+fields:
+  ### Foreign key referencing the incident room.
+  roomId: int, relation(parent=incident_room, onDelete=Cascade)
+  ### Event category.
+  eventType: TimelineEventType
+  ### Display name of the responder who triggered this event.
+  actorName: String
+  ### Plain-English summary of what changed.
+  summary: String
+  ### Optional previous state value (e.g., SEV-3).
+  previousValue: String?
+  ### Optional new state value (e.g., SEV-1).
+  newValue: String?
+  ### Timestamp when the event was recorded (UTC).
+  createdAt: DateTime, default=now
+indexes:
+  timeline_event_room_time_idx:
+    fields: roomId, createdAt

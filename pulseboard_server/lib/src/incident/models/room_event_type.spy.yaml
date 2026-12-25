@@ -1,0 +1,11 @@
+### Discriminator for real-time RoomEvent stream messages.
+enum: RoomEventType
+values:
+  - snapshotSync
+  - severityUpdated
+  - responderUpdated
+  - taskUpdated
+  - backupRequested
+  - taskTransferred
+  - timelineAppended
+  - incidentResolved

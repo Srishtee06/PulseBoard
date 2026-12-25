@@ -1,0 +1,9 @@
+### Explicit result of an atomic claimTask mutex attempt.
+class: ClaimTaskResult
+fields:
+  ### True if the caller acquired the lock; false if another responder won or task is not open.
+  acquired: bool
+  ### Authoritative task row after the atomic operation.
+  task: ActionTask
+  ### Optional human-readable conflict message when acquired is false.
+  conflictMessage: String?

@@ -1,0 +1,6 @@
+### Severity level for a live incident room.
+enum: SeverityLevel
+values:
+  - sev3
+  - sev2
+  - sev1

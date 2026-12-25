@@ -1,0 +1,15 @@
+### Type of immutable audit timeline entry.
+enum: TimelineEventType
+values:
+  - roomCreated
+  - responderJoined
+  - severityChanged
+  - taskCreated
+  - taskClaimed
+  - taskReleased
+  - taskCompleted
+  - backupRequested
+  - taskTransferred
+  - staleLockReclaimed
+  - presenceChanged
+  - allClear

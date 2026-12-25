@@ -1,0 +1,5 @@
+### Lifecycle status of an incident room.
+enum: RoomStatus
+values:
+  - active
+  - resolved

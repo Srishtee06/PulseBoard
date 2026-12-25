@@ -1,0 +1,6 @@
+### Live responder presence status inside a war-room.
+enum: PresenceStatus
+values:
+  - investigating
+  - deployingFix
+  - allClear

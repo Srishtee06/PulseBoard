@@ -1,0 +1,7 @@
+### Serializable error thrown by IncidentEndpoint for expected validation and state conflicts.
+exception: IncidentException
+fields:
+  ### Human-readable message suitable for displaying in the UI.
+  message: String
+  ### Machine-readable error code (e.g., room_not_found, room_resolved, invalid_input).
+  code: String

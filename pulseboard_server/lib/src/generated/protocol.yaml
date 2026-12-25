@@ -1,0 +1,34 @@
+emailIdp:
+  - startOtpLogin:
+  - verifyOtpLoginCode:
+  - finishOtpLogin:
+  - finishOtpRegistration:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+greeting:
+  - hello:
+incident:
+  - createRoom:
+  - joinRoom:
+  - getRoomSnapshot:
+  - heartbeat:
+  - watchRoom:
+  - updateSeverity:
+  - addTask:
+  - claimTask:
+  - releaseTask:
+  - completeTask:
+  - requestBackup:
+  - takeOverTask:
+  - reclaimStaleTask:
+  - updatePresence:
+  - triggerAllClear:
+  - getPostMortem:

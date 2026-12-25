@@ -1,0 +1,6 @@
+### Pre-loaded incident playbook templates for 1-click war-room creation.
+enum: PlaybookTemplate
+values:
+  - databaseOutage
+  - badDeployRollback
+  - eventOpsAvFailure

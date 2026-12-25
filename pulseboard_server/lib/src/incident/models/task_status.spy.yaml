@@ -1,0 +1,6 @@
+### Execution status of a claimable action task.
+enum: TaskStatus
+values:
+  - open
+  - claimed
+  - completed

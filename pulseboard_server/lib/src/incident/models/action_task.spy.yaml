@@ -1,0 +1,27 @@
+### A claimable action item in the war-room queue with mutex ownership.
+class: ActionTask
+table: action_task
+fields:
+  ### Foreign key referencing the incident room.
+  roomId: int, relation(parent=incident_room, onDelete=Cascade)
+  ### Actionable task description.
+  title: String
+  ### Execution status (open, claimed, or completed).
+  status: TaskStatus
+  ### Nullable foreign key to the responder currently holding the lock.
+  claimedById: int?, relation(parent=responder, onDelete=SetNull)
+  ### Denormalized holder name for fast rendering and post-mortem snapshots.
+  claimedByName: String?
+  ### Timestamp when the task lock was acquired (UTC).
+  claimedAt: DateTime?
+  ### True when the current holder requested backup / handoff on this task.
+  backupRequested: bool, default=false
+  ### Timestamp when backup was requested (UTC).
+  backupRequestedAt: DateTime?
+  ### Timestamp when the task was marked completed (UTC).
+  completedAt: DateTime?
+  ### Timestamp when the task was created (UTC).
+  createdAt: DateTime, default=now
+indexes:
+  action_task_room_idx:
+    fields: roomId, createdAt

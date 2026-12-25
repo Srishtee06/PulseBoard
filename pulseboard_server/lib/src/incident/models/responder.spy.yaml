@@ -1,0 +1,20 @@
+### A responder actively participating in an incident room.
+class: Responder
+table: responder
+fields:
+  ### Foreign key referencing the incident room.
+  roomId: int, relation(parent=incident_room, onDelete=Cascade)
+  ### Responder display name within the room.
+  displayName: String
+  ### Current live presence status.
+  presence: PresenceStatus
+  ### Deterministic hex color used for avatar initials.
+  avatarColorHex: String
+  ### When the responder first joined the room (UTC).
+  joinedAt: DateTime, default=now
+  ### Last activity timestamp for the responder (UTC).
+  lastSeenAt: DateTime, default=now
+indexes:
+  responder_room_name_idx:
+    fields: roomId, displayName
+    unique: true

@@ -1,0 +1,19 @@
+### Generated post-mortem summary once an incident is marked All Clear.
+class: PostMortemSummary
+fields:
+  ### The resolved incident room record.
+  room: IncidentRoom
+  ### Total incident duration in seconds from creation to resolution.
+  durationSeconds: int
+  ### Highest severity reached during the incident.
+  peakSeverity: SeverityLevel
+  ### Number of severity transitions recorded.
+  severityChangesCount: int
+  ### Total number of action tasks created in the room.
+  totalTasks: int
+  ### Number of action tasks completed.
+  completedTasks: int
+  ### All responders who participated.
+  responders: List<Responder>
+  ### Chronological immutable audit timeline (oldest first).
+  timeline: List<TimelineEvent>

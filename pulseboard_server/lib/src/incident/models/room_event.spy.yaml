@@ -1,0 +1,17 @@
+### Typed real-time event envelope streamed over Serverpod Streams per room.
+class: RoomEvent
+fields:
+  ### Discriminator indicating which payload field is populated.
+  type: RoomEventType
+  ### Updated room payload for severityUpdated / snapshotSync / incidentResolved.
+  room: IncidentRoom?
+  ### Updated responder payload for responderUpdated.
+  responder: Responder?
+  ### Updated task payload for taskUpdated.
+  task: ActionTask?
+  ### Newly appended immutable timeline event for timelineAppended.
+  timelineEvent: TimelineEvent?
+  ### Generated summary payload for incidentResolved.
+  postMortem: PostMortemSummary?
+  ### UTC timestamp when the event was emitted by the server.
+  emittedAt: DateTime

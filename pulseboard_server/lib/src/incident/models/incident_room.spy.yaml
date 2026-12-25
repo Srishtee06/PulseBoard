@@ -1,0 +1,22 @@
+### A live or resolved incident war-room.
+class: IncidentRoom
+table: incident_room
+fields:
+  ### Unique 4-digit room code prefixed with INC- (e.g., INC-4021).
+  code: String, unique
+  ### Concise title describing the incident.
+  title: String, default='Live Incident'
+  ### Current active severity level.
+  severity: SeverityLevel
+  ### Highest severity reached during the incident lifecycle.
+  peakSeverity: SeverityLevel
+  ### Current lifecycle status (active or resolved).
+  status: RoomStatus
+  ### When the incident room was created (UTC).
+  createdAt: DateTime, default=now
+  ### Display name of the responder who started the room.
+  createdByName: String
+  ### When the incident was marked All Clear (UTC).
+  resolvedAt: DateTime?
+  ### Display name of the responder who triggered All Clear.
+  resolvedByName: String?
