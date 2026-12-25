@@ -4,6 +4,7 @@
 
 Small engineering teams, hackathon crews, and event ops responders lose track of who is handling what during live incidents because updates get buried in flat chat threads. **PulseBoard** replaces noisy threads with a single shared war-room: instant 4-digit room codes, live severity sync, atomic task mutex locks, immutable audit timelines, backup handoffs, stale-lock recovery, QR join, and an interactive post-mortem replay.
 
+DEMO VIDEO: https://drive.google.com/drive/folders/18eqghGOeQQ68x9mOIZADg-zl58YXsth-?usp=sharing
 ---
 
 ## Key Features
